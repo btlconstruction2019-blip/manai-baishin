@@ -1,0 +1,10 @@
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Office temp files
+~$*
+
+# OS
+.DS_Store
