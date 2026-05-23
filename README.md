@@ -15,3 +15,7 @@
 ## Холбоо барих
 
 И-мэйл: btl.construction2019@gmail.com
+
+## Лицензи
+
+© 2026 BTL Construction. Бүх эрх хуулиар хамгаалагдсан.
